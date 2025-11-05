@@ -1,0 +1,42 @@
+{
+  "name": "pumpfun-research",
+  "version": "1.0.0",
+  "description": "Pump.fun research bot",
+  "main": "src/index.ts",
+  "scripts": {
+    "research": "ts-node src/index.ts research",
+    "start": "ts-node src/index.ts",
+    "start:webhook": "ts-node webhook-server.ts",
+    "build": "tsc",
+    "dev": "ts-node --watch src/index.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.1.8",
+    "@solana/web3.js": "^1.98.4",
+    "@types/express": "^5.0.5",
+    "axios": "^1.13.2",
+    "bs58": "^5.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "ngrok": "^5.0.0-beta.2",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.28.0",
+    "websocket": "^1.0.35",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.24",
+    "@types/websocket": "^1.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "solana",
+    "pump.fun",
+    "trading",
+    "bot"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "commonjs"
+}
